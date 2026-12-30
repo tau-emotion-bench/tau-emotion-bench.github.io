@@ -66,6 +66,13 @@ b {
   letter-spacing: -0.02em;
 }
 
+.publication-venue {
+  letter-spacing: 0.14em;
+  word-spacing: 0.15em;
+  -webkit-text-stroke: 0.035em currentColor;
+  color: red;
+}
+
 .publication-title {
   font-weight: 700 !important;
   font-size: 2.25rem !important;
